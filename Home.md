@@ -1,1 +1,1 @@
-Welcome to the daydart wiki!
+具备 Day.js 一样 API 的时间处理库.
